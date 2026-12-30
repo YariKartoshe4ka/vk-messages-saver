@@ -1,6 +1,9 @@
 # vk-messages-saver | Changelog
 
 ## [Unreleased]
+#### Fixed
+- Fixed TypeError when printing the auth-failure log path (`out_dir / "logs.txt"` concatenated with `str`)
+
 #### Security
 - Исправлен баг с неправильной конвертацией перепсики в HTML (XSS уязвимость)
 
