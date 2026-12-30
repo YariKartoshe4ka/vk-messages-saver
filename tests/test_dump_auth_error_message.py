@@ -12,16 +12,16 @@ def _auth_error():
 
 
 class BoomAPI:
-    def __init__(self, *args, **kwargs):  # noqa: U100,U101
+    def __init__(self, *args, **kwargs):  # noqa: U100
         self.users = self
 
-    def get(self, *args, **kwargs):  # noqa: U100,U101
+    def get(self, *args, **kwargs):  # noqa: U100
         raise _auth_error()
 
-    def on_api_error_6(self, request):  # noqa: U100,U101
+    def on_api_error_6(self, request):  # noqa: U100
         return None
 
-    def get_captcha_key(self, request):  # noqa: U100,U101
+    def get_captcha_key(self, request):  # noqa: U100
         return ""
 
 

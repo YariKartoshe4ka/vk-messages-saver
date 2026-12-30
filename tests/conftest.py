@@ -2,7 +2,7 @@ import sys
 import types
 
 
-def _minify(html, *args, **kwargs):  # noqa: U100,U101
+def _minify(html, *args, **kwargs):  # noqa: U100
     return html
 
 
