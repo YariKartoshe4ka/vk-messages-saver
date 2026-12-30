@@ -44,7 +44,7 @@ def dump(out_dir, include, exclude, token, nthreads, max_msgs, append, export_js
         account = api.users.get()[0]
     except VkAPIError:
         print('Failed to load base information. '
-              'See logs for details: ' + out_dir / 'logs.txt')
+              f"See logs for details: {out_dir / 'logs.txt'}")
 
         return
 
